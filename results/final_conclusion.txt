@@ -1,0 +1,10 @@
+KESIMPULAN UTAMA PENELITIAN
+----------------------------------------
+Model terbaik berdasarkan MRR@10 adalah: Cross-Encoder.
+BM25 baseline memperoleh MRR@10 = 0.7064 dan Recall@10 = 0.8894.
+Cross-Encoder memperoleh MRR@10 = 0.8500 dan Recall@10 = 0.9624.
+ColBERT memperoleh MRR@10 = 0.7941 dan Recall@10 = 0.9558.
+Cross-Encoder unggul atas ColBERT pada MRR@10 dengan selisih 0.0559.
+Cross-Encoder juga unggul pada Recall@10 dengan selisih 0.0066.
+Kedua model reranker sama-sama meningkatkan performa dibanding BM25 baseline.
+Dengan demikian, pendekatan reranking dua tahap terbukti efektif pada eksperimen ini.

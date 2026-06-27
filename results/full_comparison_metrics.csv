@@ -1,0 +1,4 @@
+Model,MRR@10,Recall@1,Recall@5,Recall@10,Latensi (ms/query),Penyimpanan (MB)
+BM25,0.7064,0.6084,0.8352,0.8894,-,-
+Cross-Encoder,0.85,0.7799,0.9436,0.9624,709.28,1253.18
+ColBERT,0.7941,0.7102,0.9104,0.9558,583.67,526.46

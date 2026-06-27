@@ -1,0 +1,5 @@
+metric,best_model,best_value
+MRR@10,Cross-Encoder,0.8499841972187104
+Recall@1,Cross-Encoder,0.7798672566371682
+Recall@5,Cross-Encoder,0.9435840707964602
+Recall@10,Cross-Encoder,0.9623893805309734
